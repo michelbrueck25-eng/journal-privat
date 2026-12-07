@@ -1,0 +1,510 @@
+{
+ "typ": "bilder",
+ "stand": "2026-12-07T06:30:00+01:00",
+ "gesehen": 25,
+ "von": 234,
+ "hinweis": "Erster Durchgang. Gelesen wurden die 25 alphabetisch ersten Dateien in bilder/, das entspricht 16 Trades. Zeichenkonvention, aus den Bildern abgeleitet und noch nicht gegen den Export geprueft: weisses Rechteck ist die Weekly-Zone, blaues Rechteck die Daily-Zone, gruene Linie der Einstieg am Zonenrand, rote Linie der Stopp, weisse waagerechte Linien die Ziele. Alle Beobachtungen unten sind bei n gleich 16 Trades zu klein fuer ein Urteil und ausdruecklich als schwach gekennzeichnet.",
+ "beobachtungen": [
+  {
+   "titel": "Verlierer haben oft gar keine Stopp- und Ziellinie im Bild",
+   "text": "Von 16 Trades haben 6 Bilder nur das Zonenrechteck ohne Stopp- und ohne Ziellinie: AUDJPY vorher, EURJPY, OEL, EURUSD live, DJI und der EURUSD-Backtest von 2017. Drei dieser Trades endeten bei minus 1 R. Das ist zunaechst eine Dokumentationsluecke und kein Befund zur Handelsqualitaet, weil der Einstiegspunkt aus diesen Bildern gar nicht ablesbar ist.",
+   "staerke": "schwach, n gleich 16"
+  },
+  {
+   "titel": "Die Daily-Zone liegt oft nicht in der Weekly-Zone sondern darunter",
+   "text": "Bei AUDJPY und bei zwei EURUSD-Backtests liegt das blaue Daily-Rechteck unterhalb des weissen Weekly-Rechtecks und nicht darin. Der Stopp liegt dann unter der Daily-Zone, bei AUDJPY war das Risiko damit mehr als vier mal so gross wie die Hoehe der Weekly-Zone. In drei anderen Faellen, NQ, EURCAD und AUDCHF, ist die Daily-Zone sauber verschachtelt und alle drei endeten im Plus.",
+   "staerke": "schwach, n gleich 6 mit Daily-Zone"
+  },
+  {
+   "titel": "Das Zonenalter streut extrem",
+   "text": "Belegte Werte: rund 22 Wochen bei AUDJPY live, 49 Wochen beim aktuellen AUDUSD-Check, rund 70 Wochen bei GBPCHF, rund 75 Wochen bei einem EURUSD-Backtest und rund 280 Wochen bei einem EURUSD-Backtest aus einer Zone von Januar 2017. Eine Obergrenze fuer das Zonenalter gibt es in der Regel offenbar nicht.",
+   "staerke": "schwach, n gleich 5 ablesbare Werte"
+  },
+  {
+   "titel": "Die COT-Bedingung war auch bei einem Verlierer im Maximum",
+   "text": "Der AUDJPY-Trade mit minus 1 R zeigt im Exit-Bild einen COT Index FX von 100 gegen 17 auf der Gegenseite, also die maximale Auspraegung der eigenen Bedingung. Drei EURUSD-Shorts im Backtest mit COT-Werten von 24 gegen 64, 1 gegen 95 und 100 gegen 0 endeten dagegen alle bei plus 1 R. Ein extremer COT-Wert allein sagt also nichts ueber den Ausgang.",
+   "staerke": "schwach, n gleich 4 Bilder mit Indikatoren"
+  },
+  {
+   "titel": "Der Einstieg liegt durchgehend am Zonenrand, nie in der Zonenmitte",
+   "text": "In allen 9 Bildern mit gruener Einstiegslinie liegt der Einstieg genau an der Zonenober- bzw. bei Shorts an der Zonenunterkante. Die Variante B aus dem Einstiegs-Check, Einstieg in der Zonenmitte, kommt in keinem einzigen Bild vor.",
+   "staerke": "schwach, n gleich 9 Bilder mit Einstiegslinie"
+  }
+ ],
+ "bilder": [
+  {
+   "trade": "mu5dqw2cwb8j4c",
+   "bild": "mu5dqw2cwb8j4c_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": 1,
+   "quelle": "live",
+   "phase": "vorher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "daily_zone": false,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "indikatoren": false,
+    "kurs_an_zonenoberkante": true,
+    "zonenalter_wochen": "ca. 22"
+   },
+   "notiz": "Weekly-Rechteck etwa 109,0 bis 110,7 aus April 2026, Kurs 110,672 genau an der Oberkante, keine Stopp- oder Ziellinie eingezeichnet."
+  },
+  {
+   "trade": "mu6sia1s3qam1d",
+   "bild": "mu6sia1s3qam1d_0.jpg",
+   "paar": "NQ",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "einstieg_zonenoberkante": true,
+    "caption_falsch": true
+   },
+   "notiz": "Weekly-Zone 26.898 bis 27.675, Einstieg gruen an der Oberkante 27.674, Stopp rot 26.820 knapp unter der Zone, Ziele 28.568 und 29.461. Bildunterschrift sagt Daily, der Chart ist 1W."
+  },
+  {
+   "trade": "mu6sia1s3qam1d",
+   "bild": "mu6sia1s3qam1d_1.jpg",
+   "paar": "NQ",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1T",
+   "tags": {
+    "zone": "daily",
+    "daily_in_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 1
+   },
+   "notiz": "Daily-Zone blau etwa 26.900 bis 27.270 liegt innerhalb der Weekly-Zone, also sauber verschachtelt. Einstieg trotzdem an der Weekly-Oberkante."
+  },
+  {
+   "trade": "mu6swm8ynuk152",
+   "bild": "mu6swm8ynuk152_0.jpg",
+   "paar": "EURCAD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": true,
+    "daily_in_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "einstieg_zonenoberkante": true
+   },
+   "notiz": "Weekly-Zone 1,60023 bis 1,60917, Einstieg gruen an der Oberkante, Stopp 1,59934 nur 9 Pips unter der Zone, Ziele 1,61944 und 1,62972. Enger Stopp relativ zur Zonenhoehe."
+  },
+  {
+   "trade": "mu6swm8ynuk152",
+   "bild": "mu6swm8ynuk152_1.jpg",
+   "paar": "EURCAD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1T",
+   "tags": {
+    "zone": "daily",
+    "daily_in_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "ziel1_erreicht": true
+   },
+   "notiz": "Daily-Sicht. Ziel 1 bei 1,61107 wurde erreicht, Ziel 2 bei 1,61687 nur angetippt, danach faellt der Kurs zurueck auf 1,6075. Passt zum Ergebnis 1 R."
+  },
+  {
+   "trade": "mu6tvozslxn8a4",
+   "bild": "mu6tvozslxn8a4_0.jpg",
+   "paar": "AUDCHF",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": true,
+    "daily_in_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "beide_ziele_erreicht": true
+   },
+   "notiz": "Weekly-Zone 0,56441 bis 0,57104, Stopp 0,56375, Ziele 0,57866 und 0,58629. Der Kurs lief auf 0,58789 und damit ueber beide Ziele, erfasst sind 1,5 R."
+  },
+  {
+   "trade": "mu6tvozslxn8a4",
+   "bild": "mu6tvozslxn8a4_1.jpg",
+   "paar": "AUDCHF",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1T",
+   "tags": {
+    "zone": "daily",
+    "daily_in_weekly": true,
+    "kein_ruecklauf_in_daily_zone": true
+   },
+   "notiz": "Daily-Sicht: der Kurs lief nach dem Einstieg ohne nennenswerten Ruecksetzer durch, die Daily-Zone 0,56441 bis 0,56830 wurde nicht noch einmal getestet."
+  },
+  {
+   "trade": "mu6u1iuwz8q6s1",
+   "bild": "mu6u1iuwz8q6s1_0.jpg",
+   "paar": "EURJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": false,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "zone_durchschlagen": true,
+    "hoehere_zeitebene_abwaerts": true
+   },
+   "notiz": "Nur das Weekly-Rechteck etwa 180,1 bis 182,3 ist gezeichnet, keine Stopp- oder Ziellinie. Der Kurs faellt mit zwei grossen Abwaertskerzen auf 177,8 glatt durch die Zone. Long gegen eine klar nach unten drehende Wochenstruktur."
+  },
+  {
+   "trade": "mu6u6owhe7xx9t",
+   "bild": "mu6u6owhe7xx9t_0.jpg",
+   "paar": "OEL",
+   "dir": "long",
+   "r": 1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": false,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "kurs_weit_ueber_zone": true
+   },
+   "notiz": "Weekly-Zone etwa 73,5 bis 81,5, der Kurs steht bei 95,74 und damit weit darueber. Keine Stopp- oder Ziellinie, der Einstiegspunkt ist aus dem Bild nicht ablesbar."
+  },
+  {
+   "trade": "mu6ud7awrbclxi",
+   "bild": "mu6ud7awrbclxi_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": -1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": false,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "zone_durchschlagen": true
+   },
+   "notiz": "Weekly-Zone 1,1500 bis 1,1565, eine grosse Abwaertskerze schlaegt auf 1,14537 durch und schliesst bei 1,14709. Keine Stopp- oder Ziellinie gezeichnet."
+  },
+  {
+   "trade": "mu6ughdt7ff9sa",
+   "bild": "mu6ughdt7ff9sa_0.jpg",
+   "paar": "DJI",
+   "dir": "long",
+   "r": -1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": false,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "zone_durchschlagen": true,
+    "hoehere_zeitebene_abwaerts": true
+   },
+   "notiz": "Weekly-Zone etwa 51.600 bis 52.400 nach einem Hoch bei 54.800. Der Kurs faellt in die Zone und mit einem langen Docht auf 51.200 darunter. Long in eine fallende Wochenstruktur, keine Linien gezeichnet."
+  },
+  {
+   "trade": "mu6uj7qjb7nftl",
+   "bild": "mu6uj7qjb7nftl_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "live",
+   "phase": "vorher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": true,
+    "daily_unter_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 1,
+    "einstieg_zonenoberkante": true,
+    "crv": "etwa 1 zu 1"
+   },
+   "notiz": "Weekly-Zone sehr duenn 111,0 bis 111,521, die blaue Daily-Zone 109,222 bis 110,95 liegt darunter und nicht darin. Einstieg 111,521, Stopp 108,992, Ziel 114,166. Der Stopp liegt unter der Daily-Zone, das Risiko ist damit mehr als vier mal so gross wie die Weekly-Zonenhoehe."
+  },
+  {
+   "trade": "mu6uj7qjb7nftl",
+   "bild": "mu6uj7qjb7nftl_1.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "live",
+   "phase": "vorher",
+   "tf": "1T",
+   "tags": {
+    "zone": "daily",
+    "daily_unter_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 1,
+    "mehrfache_beruehrung": true
+   },
+   "notiz": "Daily-Sicht: die Zone wurde vor dem Einstieg mehrfach beruehrt, im August und erneut Anfang September. Mehrfachberuehrung schwaecht eine Zone."
+  },
+  {
+   "trade": "mu6uj7qjb7nftl",
+   "bild": "mu6uj7qjb7nftl_2.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "indikatoren": true,
+    "cot_index": 100,
+    "cot_index_gegen": 17,
+    "acosc_vs_dxy": 23.8,
+    "zone_durchschlagen": true
+   },
+   "notiz": "Exit-Bild mit Indikatoren: COT Index FX steht bei 100 gegen 17 auf der Gegenseite, also im maximalen Bereich der eigenen Bedingung, der Asset Comparison Oscillator gegen DXY bei 23,8 neutral. Trotz perfekter COT-Bedingung endet der Trade bei minus 1 R, der Kurs faellt auf 108,706."
+  },
+  {
+   "trade": "mu6un8dfwnto75",
+   "bild": "mu6un8dfwnto75_0.jpg",
+   "paar": "GBPCHF",
+   "dir": "short",
+   "r": 0,
+   "quelle": "live",
+   "phase": "vorher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zonenalter_wochen": "ca. 70",
+    "stop_linie": false,
+    "ziel_linien": false,
+    "zone_sehr_alt": true
+   },
+   "notiz": "Die Weekly-Zone 1,1050 bis 1,1200 stammt aus April 2025 und ist damit rund 70 Wochen alt. Der Kurs naehert sich ihr erstmals wieder von unten."
+  },
+  {
+   "trade": "mu6un8dfwnto75",
+   "bild": "mu6un8dfwnto75_1.jpg",
+   "paar": "GBPCHF",
+   "dir": "short",
+   "r": 0,
+   "quelle": "live",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "stop_linie": true,
+    "ziel_linien": 3,
+    "einstieg_zonenunterkante": true,
+    "break_even": true
+   },
+   "notiz": "Einstieg gruen an der Zonenunterkante 1,1050, Stopp rot knapp ueber 1,1200, drei Ziele bei etwa 1,0855, 1,0700 und 1,0545. Der Kurs tippt die Zone nur an und laeuft seitwaerts, Ergebnis 0 R."
+  },
+  {
+   "trade": "mua2axxrn5zt1b",
+   "bild": "mua2axxrn5zt1b_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "daily_zone": true,
+    "daily_unter_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "zonenalter_wochen": "ca. 26",
+    "replay": true
+   },
+   "notiz": "Backtest im TradingView-Replay, Daten 2021. Weekly-Zone 1,1760 bis 1,1860, blaue Zone 1,1600 bis 1,1700 darunter, Stopp etwa 1,1555, Ziele 1,2150 und 1,2395. Der Kurs erreicht 1,2245."
+  },
+  {
+   "trade": "mua2kmlhmh20wc",
+   "bild": "mua2kmlhmh20wc_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zwei_zonen": true,
+    "daily_unter_weekly": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "replay": true
+   },
+   "notiz": "Zwei getrennte Zonenpaare im selben Bild, eine aeltere aus Ende 2020 und die genutzte aus April 2021. Einstieg gruen bei etwa 1,1800, Stopp 1,1700, Ziele 1,1890 und 1,1990. Enge Ziele, Chance-Risiko unter 2."
+  },
+  {
+   "trade": "mua2kmlhmh20wc",
+   "bild": "mua2kmlhmh20wc_1.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1T",
+   "tags": {
+    "zone": "daily",
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "mehrfache_beruehrung": true,
+    "replay": true
+   },
+   "notiz": "Daily-Sicht: der Kurs arbeitet sich ueber zwei Wochen in der Zone seitwaerts, beruehrt sie mehrfach und bricht dann nach oben aus. Beide Ziele werden erreicht."
+  },
+  {
+   "trade": "mua2qkugxhv99k",
+   "bild": "mua2qkugxhv99k_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1T",
+   "tags": {
+    "zone": "daily",
+    "zonenalter_wochen": "ca. 75",
+    "zone_sehr_alt": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "replay": true
+   },
+   "notiz": "Die Zone stammt aus Juli 2020 und wird erst im Dezember 2021 genutzt, rund 75 Wochen Alter. Ziele 1,1350 und 1,1420 werden erreicht, danach faellt der Kurs unter den Stopp. Das Ergebnis 1,5 R haengt daran dass das Ziel vor dem Stopp lag."
+  },
+  {
+   "trade": "mua2qkugxhv99k",
+   "bild": "mua2qkugxhv99k_1.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_sehr_alt": true,
+    "stop_linie": true,
+    "ziel_linien": 2,
+    "replay": true
+   },
+   "notiz": "Weekly-Sicht derselben Zone. Die Zone ist sehr breit, 1,1165 bis 1,1300, der Stopp liegt dicht darunter bei 1,1155. Breite Zone plus enger Stopp heisst kleines R pro Punkt."
+  },
+  {
+   "trade": "mua2wevxdl97hb",
+   "bild": "mua2wevxdl97hb_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zonenalter_wochen": "ca. 280",
+    "zone_extrem_alt": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "replay": true
+   },
+   "notiz": "Extremfall Zonenalter: die Zone 1,0345 bis 1,0490 stammt aus Januar 2017 und wird im Sommer 2022 angelaufen, das sind rund 280 Wochen. Keine Stopp- oder Ziellinie gezeichnet."
+  },
+  {
+   "trade": "mua34xlkz4o64m",
+   "bild": "mua34xlkz4o64m_0.jpg",
+   "paar": "EURUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "indikatoren": true,
+    "cot_index": 24,
+    "cot_index_gegen": 64,
+    "acosc_vs_dxy": 9.4,
+    "acosc_text": "ueberverkauft",
+    "stop_linie": true,
+    "ziel_linien": 1,
+    "replay": true
+   },
+   "notiz": "Short mit Indikatoren: COT Index FX 24 gegen 64, der Asset Comparison Oscillator gegen DXY steht bei 9,4 und damit auf ueberverkauft. Einstieg gruen an der Zonenunterkante 1,0000, Stopp knapp ueber 1,0200, Ziel 0,9700, erreicht."
+  },
+  {
+   "trade": "mua3a6e9uye027",
+   "bild": "mua3a6e9uye027_0.jpg",
+   "paar": "EURUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "indikatoren": true,
+    "cot_index": 1,
+    "cot_index_gegen": 95,
+    "acosc_vs_dxy": 98.9,
+    "acosc_text": "ueberkauft",
+    "zwei_zonen": true,
+    "stop_linie": true,
+    "replay": true
+   },
+   "notiz": "COT Index FX steht bei 1 gegen 95, der Asset Comparison Oscillator gegen DXY bei 98,9 und damit auf ueberkauft. Das ist die spiegelbildliche Extrembedingung zum vorigen Bild, hier fuer einen Short in EURUSD im November 2022. Ergebnis 1 R."
+  },
+  {
+   "trade": "mua3d6azxnj1gw",
+   "bild": "mua3d6azxnj1gw_0.jpg",
+   "paar": "EURUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "indikatoren": true,
+    "cot_index": 100,
+    "cot_index_gegen": 0,
+    "acosc_vs_dxy": 99.3,
+    "acosc_text": "ueberkauft",
+    "stop_linie": true,
+    "replay": true
+   },
+   "notiz": "Dritter Short derselben Serie, COT Index FX 100 gegen 0 und Oszillator 99,3. Einstieg gruen an der Zonenunterkante etwa 1,0735, Stopp rot knapp ueber 1,0800. Sehr enger Stopp von rund 65 Pips bei einer Zonenhoehe von etwa 100 Pips."
+  }
+ ]
+}
