@@ -1,7 +1,7 @@
 {
  "typ": "bilder",
- "stand": "2026-12-07T06:30:00+01:00",
- "gesehen": 25,
+ "stand": "2026-12-08T06:30:00+01:00",
+ "gesehen": 50,
  "von": 234,
  "hinweis": "Erster Durchgang. Gelesen wurden die 25 alphabetisch ersten Dateien in bilder/, das entspricht 16 Trades. Zeichenkonvention, aus den Bildern abgeleitet und noch nicht gegen den Export geprueft: weisses Rechteck ist die Weekly-Zone, blaues Rechteck die Daily-Zone, gruene Linie der Einstieg am Zonenrand, rote Linie der Stopp, weisse waagerechte Linien die Ziele. Alle Beobachtungen unten sind bei n gleich 16 Trades zu klein fuer ein Urteil und ausdruecklich als schwach gekennzeichnet.",
  "beobachtungen": [
@@ -505,6 +505,532 @@
     "replay": true
    },
    "notiz": "Dritter Short derselben Serie, COT Index FX 100 gegen 0 und Oszillator 99,3. Einstieg gruen an der Zonenunterkante etwa 1,0735, Stopp rot knapp ueber 1,0800. Sehr enger Stopp von rund 65 Pips bei einer Zonenhoehe von etwa 100 Pips."
+  },
+  {
+   "trade": "muaa34ges93sa3",
+   "bild": "muaa34ges93sa3_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": false,
+    "cot_index": 100,
+    "cot_passend": true,
+    "aco_vs_dxy": 45.3,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 1,0650 bis 1,0720 aus Nov 2023 mit zweiter blauer Zone darin, Kurs 1,08726 deutlich ueber der Zone, rote Stopplinie unter der Zone sichtbar. COT Index 100 und damit im Extrem auf der Long-Seite."
+  },
+  {
+   "trade": "mue42an0po93nh",
+   "bild": "mue42an0po93nh_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 0.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 0,
+    "cot_passend": true,
+    "aco_vs_dxy": null,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 1,2760 bis 1,2900 aus Mrz 2024, Kurs 1,29682 am oberen Rand und gerade mit langer blauer Kerze hineingelaufen. COT Index faellt auf 0, Asset Comparison Oscillator leer. Keine Stopp- oder Ziellinie."
+  },
+  {
+   "trade": "mufk4palh4c89y",
+   "bild": "mufk4palh4c89y_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": true,
+    "cot_index": 100,
+    "cot_passend": true,
+    "aco_vs_dxy": 6.9,
+    "indikatoren": true
+   },
+   "notiz": "Mehrere verschachtelte Weekly-Rechtecke, aktive Zone 1,2100 bis 1,2400, Kurs 1,23556 in der Zone. Rote Stopplinie bei etwa 1,2300 und gruene Linie oben. COT Index 100, ACO vs DXY ueberverkauft 6,9."
+  },
+  {
+   "trade": "mufq7wtf5ys1t6",
+   "bild": "mufq7wtf5ys1t6_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 100,
+    "cot_passend": true,
+    "aco_vs_dxy": 24.1,
+    "indikatoren": true
+   },
+   "notiz": "Breites Weekly-Rechteck 1,3150 bis 1,3300 aus Apr 2025, Kurs 1,35006 weit darueber, zweite kleine Zone oben rechts. COT Index springt von unter 10 auf 100. Keine Stopplinie eingezeichnet."
+  },
+  {
+   "trade": "muftu0tb35jk1x",
+   "bild": "muftu0tb35jk1x_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 58,
+    "cot_passend": false,
+    "aco_vs_dxy": 89.5,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 98,0 bis 100,0, Kurs 103,789 klar darueber nach starkem Anstieg. COT Index 58 und damit neutral, einziger Wert dieser Gruppe ohne klares Extrem. ACO vs DXY ueberkauft 89,5."
+  },
+  {
+   "trade": "muiickj9rfa63v",
+   "bild": "muiickj9rfa63v_0.jpg",
+   "paar": "USDCHF",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 4,
+    "cot_passend": true,
+    "aco_vs_dxy": 4.9,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 0,9350 bis 0,9450 aus Mrz 2021, Kurs 0,91837 darunter. COT Index 4 im Short-Extrem, ACO vs DXY ueberverkauft 4,9. Keine Stopp- oder Ziellinie."
+  },
+  {
+   "trade": "muitj420h1uvyq",
+   "bild": "muitj420h1uvyq_0.jpg",
+   "paar": "USDCHF",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 6,
+    "cot_passend": true,
+    "aco_vs_dxy": 16.0,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 0,9900 bis 1,0070 aus Mai 2022 am Hoch, Kurs 0,96759 darunter. COT Index faellt von ueber 80 auf 6. Zweite aeltere Zone links unten bei 0,9300 bis 0,9500."
+  },
+  {
+   "trade": "muq00w5pnsl7yq",
+   "bild": "muq00w5pnsl7yq_0.jpg",
+   "paar": "USDJPY",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 88,
+    "cot_passend": true,
+    "aco_vs_dxy": 94.9,
+    "indikatoren": true
+   },
+   "notiz": "Zwei Weekly-Rechtecke, oben 147,3 bis 152,0 und unten 144,0 bis 146,3, Kurs 150,141 zwischen beiden. COT Index 88 mit zweiter Linie 91, ACO vs DXY ueberkauft 94,9."
+  },
+  {
+   "trade": "muwdgemzwuuyb1",
+   "bild": "muwdgemzwuuyb1_0.jpg",
+   "paar": "CHFJPY",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": true,
+    "cot_index": 90,
+    "cot_passend": true,
+    "aco_vs_dxy": 98.6,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 158,5 bis 163,0, Kurs 169,613 weit darueber nach steilem Anstieg. Rote Stopplinie unter der Zone und gruene Linie am oberen Rand. COT Index 90, ACO vs DXY ueberkauft 98,6."
+  },
+  {
+   "trade": "muwdnyslpg2ai7",
+   "bild": "muwdnyslpg2ai7_0.jpg",
+   "paar": "CHFJPY",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": false,
+    "cot_index": 0,
+    "cot_passend": true,
+    "aco_vs_dxy": 100.0,
+    "indikatoren": true
+   },
+   "notiz": "Zwei Weekly-Rechtecke, aktives 169,0 bis 170,3, Kurs 171,328 knapp darueber. Rote Stopplinie direkt am oberen Zonenrand. COT Index faellt von 100 auf 0, ACO vs DXY am Maximum 100."
+  },
+  {
+   "trade": "mv14v1r573w1qt",
+   "bild": "mv14v1r573w1qt_0.jpg",
+   "paar": "GBPCAD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": true,
+    "cot_index": 80,
+    "cot_passend": true,
+    "aco_vs_dxy": 100.0,
+    "indikatoren": true
+   },
+   "notiz": "Mehrere verschachtelte Weekly-Rechtecke, aktives 1,6800 bis 1,7000, Kurs 1,74686 darueber. Rote Stopplinien an zwei Stellen und gruene Linie am Zonenrand. COT Index 80 und steigend."
+  },
+  {
+   "trade": "muaa7fzh99d4gx",
+   "bild": "muaa7fzh99d4gx_0.jpg",
+   "paar": "EURUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": true,
+    "cot_index": 91,
+    "cot_passend": true,
+    "aco_vs_dxy": 23.0,
+    "indikatoren": true
+   },
+   "notiz": "Grosses Weekly-Rechteck 1,0450 bis 1,0600 und kleineres blaues 1,0650 bis 1,0730 darueber, Kurs 1,07548. COT Index 91 mit zweiter Linie 85. Rote und gruene Linien an beiden Zonen."
+  },
+  {
+   "trade": "mub6s4w1p1wmtj",
+   "bild": "mub6s4w1p1wmtj_0.jpg",
+   "paar": "EURAUD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": false,
+    "cot_index": 6,
+    "cot_passend": true,
+    "aco_vs_dxy": 93.8,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 1,5950 bis 1,6230 aus Jan 2022, Kurs 1,55059 darunter, rote Stopplinie ueber dem oberen Zonenrand. Zweite Zone 1,5350 bis 1,5450 darunter. COT Index 6 mit zweiter Linie 5."
+  },
+  {
+   "trade": "mufk7bo9nn06rf",
+   "bild": "mufk7bo9nn06rf_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": false,
+    "cot_index": 91,
+    "cot_passend": true,
+    "aco_vs_dxy": 48.5,
+    "indikatoren": true
+   },
+   "notiz": "Zwei grosse Weekly-Rechtecke 1,2100 bis 1,2300 und 1,2000 bis 1,2300, Kurs 1,25660 darueber. Lange rote Stopplinie bei etwa 1,2290 quer durch das Bild. COT Index 91."
+  },
+  {
+   "trade": "muftqkf3gjxe7v",
+   "bild": "muftqkf3gjxe7v_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 66,
+    "cot_passend": false,
+    "aco_vs_dxy": 43.7,
+    "indikatoren": true
+   },
+   "notiz": "Kleines Weekly-Rechteck 97,3 bis 98,4, Kurs 96,390 darunter. Einziger Trade dieser Gruppe mit COT Index gegen die Richtung: 66 und steigend bei einem Short. Trotzdem plus 1 R."
+  },
+  {
+   "trade": "mugovl9k92rkrt",
+   "bild": "mugovl9k92rkrt_0.jpg",
+   "paar": "NZDCHF",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 9,
+    "cot_passend": true,
+    "aco_vs_dxy": 100.0,
+    "indikatoren": true
+   },
+   "notiz": "Sehr breites Weekly-Rechteck 0,6780 bis 0,6900 aus Jan 2019, Kurs 0,66660 nach steilem Anstieg knapp darunter. Zweite Zone 0,6450 bis 0,6560. COT Index 9, ACO vs DXY 100."
+  },
+  {
+   "trade": "mugps5l9jblegr",
+   "bild": "mugps5l9jblegr_0.jpg",
+   "paar": "NZDCHF",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 82,
+    "cot_passend": true,
+    "aco_vs_dxy": 9.9,
+    "indikatoren": true
+   },
+   "notiz": "Zwei Weekly-Rechtecke, oben 0,5445 bis 0,5500 und unten 0,5250 bis 0,5310, Kurs 0,54326 im oberen. COT Index 82, ACO vs DXY ueberverkauft 9,9. Keine Stopplinie."
+  },
+  {
+   "trade": "mugqezl8vrm2tf",
+   "bild": "mugqezl8vrm2tf_0.jpg",
+   "paar": "NZDCHF",
+   "dir": "short",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 0,
+    "cot_passend": true,
+    "aco_vs_dxy": 84.2,
+    "indikatoren": true
+   },
+   "notiz": "Weekly-Rechteck 0,4780 bis 0,4820, Kurs 0,47587 knapp darunter nach Anstieg in die Zone. COT Index faellt von ueber 80 auf 0, ACO vs DXY ueberkauft 84,2."
+  },
+  {
+   "trade": "mujl1mh2k4ykc6",
+   "bild": "mujl1mh2k4ykc6_0.jpg",
+   "paar": "EURCHF",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": true,
+    "cot_index": 100,
+    "cot_passend": true,
+    "aco_vs_dxy": 58.7,
+    "indikatoren": true
+   },
+   "notiz": "Dicht gezeichnetes Bild mit vielen weissen Linien und zwei Weekly-Rechtecken, aktives 1,0670 bis 1,0760, Kurs 1,08279 darueber. Rote und gruene Linien an beiden Zonen. COT Index 100."
+  },
+  {
+   "trade": "mujltp7z6v6g5s",
+   "bild": "mujltp7z6v6g5s_0.jpg",
+   "paar": "EURCHF",
+   "dir": "long",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": true,
+    "cot_index": 95,
+    "cot_passend": true,
+    "aco_vs_dxy": 0.9,
+    "indikatoren": true
+   },
+   "notiz": "Verlusttrade. Zwei breite Weekly-Rechtecke 1,0600 bis 1,0650 und 1,0500 bis 1,0555, Kurs 1,04980 ist durch beide nach unten durchgefallen. COT Index stand mit 95 klar auf der Long-Seite und hat den Verlust nicht verhindert, ACO vs DXY ueberverkauft 0,9."
+  },
+  {
+   "trade": "mumnvcy5d1kduq",
+   "bild": "mumnvcy5d1kduq_0.jpg",
+   "paar": "USDJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 100,
+    "cot_passend": true,
+    "aco_vs_dxy": 3.1,
+    "indikatoren": true
+   },
+   "notiz": "Verlusttrade. Weekly-Rechteck 131,5 bis 136,0, Kurs 129,302 nach minus 2,11 Prozent unter die Zone gefallen. COT Index blau 100 und orange 0, die beiden Linien stehen gegeneinander. Keine Stopplinie eingezeichnet."
+  },
+  {
+   "trade": "murhqpumr1psoj",
+   "bild": "murhqpumr1psoj_0.jpg",
+   "paar": "AUDUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 84,
+    "cot_passend": true,
+    "aco_vs_dxy": 56.2,
+    "indikatoren": true
+   },
+   "notiz": "Zwei Weekly-Rechtecke 0,7000 bis 0,7100 und 0,7250 bis 0,7300, Kurs 0,71849 zwischen beiden. COT Index blau 84 und orange 9, ACO vs DXY neutral 56,2."
+  },
+  {
+   "trade": "murhv8vm12ab83",
+   "bild": "murhv8vm12ab83_0.jpg",
+   "paar": "AUDUSD",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": false,
+    "ziel_linien": false,
+    "cot_index": 0,
+    "cot_passend": true,
+    "aco_vs_dxy": 84.6,
+    "indikatoren": true
+   },
+   "notiz": "Verlusttrade. Weekly-Rechteck 0,7480 bis 0,7560, Kurs 0,74788 in der Zone nach einer langen Dochtkerze bis 0,76614. Die Dochtkerze ueber den Zonenrand ist der sichtbare Grund fuer den Stopp. COT Index blau 0 und orange 75."
+  },
+  {
+   "trade": "muwe12tnp744rh",
+   "bild": "muwe12tnp744rh_0.jpg",
+   "paar": "CHFJPY",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": false,
+    "cot_index": 21,
+    "cot_passend": true,
+    "aco_vs_dxy": 91.2,
+    "indikatoren": true
+   },
+   "notiz": "Verlusttrade. Mehrere Weekly-Rechtecke, aktives 170,0 bis 173,2, Kurs 173,430 am oberen Rand. COT Index 21 stuetzte den Short, ACO vs DXY ueberkauft 91,2. Rote Stopplinien an zwei aelteren Zonen."
+  },
+  {
+   "trade": "muwe4gyevmun8g",
+   "bild": "muwe4gyevmun8g_0.jpg",
+   "paar": "CHFJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone": "weekly",
+    "zone_gezeichnet": true,
+    "stop_linie": true,
+    "ziel_linien": false,
+    "cot_index": 79,
+    "cot_passend": true,
+    "aco_vs_dxy": 3.3,
+    "indikatoren": true
+   },
+   "notiz": "Verlusttrade. Weekly-Rechteck 168,0 bis 170,0, Kurs 172,080 darueber, zweite Zone 169,0 bis 173,0 links. COT Index 79 auf der Long-Seite, ACO vs DXY ueberverkauft 3,3. Rote Stopplinie an der linken Zone."
   }
- ]
+ ],
+ "zwischenbefund": "Stand nach 50 von 234 Bildern (Lauf 08.12. 06:30). Die zweite Gruppe von 25 Bildern sind alle Backtest-Exit-Bilder auf Wochenkerzen mit COT Index FX und Asset Comparison Oscillator gegen den Dollar-Index. Auffaelligster Befund, bewusst als NICHT verwertbar gekennzeichnet: In 24 von 25 Faellen stand der COT Index auf derselben Seite wie der Trade, bei Longs zwischen 79 und 100 und bei Shorts zwischen 0 und 21. Einzige Ausnahme ist muftqkf3gjxe7v mit einem Short bei COT 66, und dieser Trade gewann. Weil die COT-Ausrichtung praktisch konstant ist, trennt sie in dieser Stichprobe Gewinner nicht von Verlierern: alle fuenf Verlusttrades der Gruppe waren ebenfalls COT-konform. Der Asset Comparison Oscillator gegen den Dollar-Index liefert ebenfalls keine Trennung, Extremwerte unter 5 und ueber 90 kommen bei Gewinnern wie bei Verlierern vor. Ein moeglicher Ansatz fuer spaeter, noch zu klein fuer eine Aussage: bei murhv8vm12ab83 ist eine lange Dochtkerze ueber den Zonenrand der sichtbare Stoppgrund, waehrend die Kerze selbst in der Zone schliesst. Stopplinien sind nur auf 12 der 25 Bilder eingezeichnet, Ziellinien auf 6. Keine dieser Beobachtungen erfuellt die Schwelle von 8 Trades mit klarem Vorteil, deshalb steht nichts davon in analyse.json."
 }
