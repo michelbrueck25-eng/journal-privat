@@ -1,10 +1,34 @@
 {
  "typ": "bilder",
- "stand": "2026-12-09T06:30:00+01:00",
- "gesehen": 75,
+ "stand": "2026-12-09T14:40:00+01:00",
+ "gesehen": 100,
  "von": 234,
  "hinweis": "Stand 09.12. 06:30: 75 von 234 Bildern gesichtet. Die Bilder werden in Dateinamen-Reihenfolge abgearbeitet, und die haengt am Erstellungszeitpunkt, der wiederum nach Paaren geordnet ist. Die bisher gesehene Haelfte ist deshalb KEINE Zufallsstichprobe: der aktuelle Block besteht fast nur aus Weekly-Backtest-Bildern zu EURUSD, EURAUD und GBPUSD. Auswertungen nach Paar oder Quelle sind aus diesem Grund noch nicht belastbar und es wird bewusst kein Muster nach analyse.json geschrieben. Beobachtung ohne Beleg, weil die Gegengruppe erst n=4 hat: bei den vier Verlusttrades dieses Blocks stand der Kurs beim Ausstieg dreimal noch in oder am Rand der Zone, bei den Gewinnern dagegen fast immer klar ausserhalb. Das wird geprueft, sobald beide Gruppen mindestens 8 Faelle haben. Neu als Merkmal aufgenommen: verschachtelte Zonen (weisses Weekly-Rechteck mit blauem Rechteck darin), bisher 11 Faelle, sowie die Breite und zeitliche Laenge der Zone, die stark streut von rund 80 Pips bis ueber 300 Pips und von wenigen Wochen bis ueber ein Jahr.",
  "beobachtungen": [
+  {
+   "titel": "Einstiege bei neutralem Asset Comparison Oscillator schneiden in diesen 25 Bildern deutlich besser ab als Einstiege im Oszillator-Extrem",
+   "stand": "2026-12-09",
+   "stichprobe": "25 Backtest-Trades auf Weekly, GBPUSD AUDJPY NZDCHF, Analysedaten 2020 bis 2026, Bilder 76 bis 100 von 234",
+   "text": "Ich habe bei jedem der 25 Bilder den Wert des Asset Comparison Oscillator am rechten Rand des Wiedergabe-Fensters abgelesen und mit dem Ergebnis verglichen. Zehn Trades wurden eroeffnet, waehrend der Oszillator ausdruecklich ueberkauft oder ueberverkauft anzeigte. Diese zehn ergeben zusammen 0,0 R bei fuenf Gewinnern und fuenf Verlierern. Dreizehn Trades wurden bei neutralem Oszillator eroeffnet. Diese dreizehn ergeben zusammen plus 11,5 R bei zwoelf Gewinnern und einem Verlierer, also im Schnitt plus 0,88 R. Die restlichen zwei Trades liefen gegen das Oszillator-Extrem und gewannen beide. Anders gesagt: alle sechs Verlierer des Satzes bis auf einen fallen in die Gruppe mit Oszillator-Extrem.",
+   "einschraenkungen": "Erstens ist der abgelesene Wert der am rechten Rand der Wiedergabe und damit nicht zwingend der Wert am Einstiegstag. Zweitens sind es nur 25 Bilder aus drei Paaren und nur Backtest-Trades. Drittens haben fast alle Trades ein festes Ziel von 1 R, die Ergebnisverteilung ist also kuenstlich schmal. Viertens ist die Richtung der Vermutung unangenehm: ein Extremwert des Oszillators ist genau das, was die Strategie als Bestaetigung sucht. Das waere also kein Feinschliff, sondern ein Widerspruch zur Regel. Bevor daraus ein Tipp wird, muss die Zahl gegen die Kerzen aus marktdaten/ am tatsaechlichen Einstiegstag nachgerechnet und ueber alle 234 Bilder gefuehrt werden.",
+   "naechster_schritt": "Den Oszillator-Zustand bei den restlichen 134 offenen Bildern mit erfassen, danach gegen die Kerzen am Einstiegstag pruefen und erst bei mindestens 40 Trades je Gruppe als Muster in analyse.json aufnehmen."
+  },
+  {
+   "titel": "Bei sieben von 25 Bildern stuetzt der sichtbare COT-Index die Handelsrichtung nicht, obwohl bei allen 25 das COT-Kriterium im Journal auf erfuellt steht",
+   "stand": "2026-12-09",
+   "stichprobe": "25 Backtest-Trades, Bilder 76 bis 100 von 234",
+   "text": "Als stuetzend zaehle ich einen COT-Index ab 70 bei einem Long und bis 30 bei einem Short. Achtzehn der 25 Trades erfuellen das und ergeben im Schnitt plus 0,42 R bei zwoelf Gewinnern. Drei Trades haben einen COT-Index zwischen 31 und 69 und ergeben plus 1,33 R bei drei Gewinnern. Vier Trades laufen ausdruecklich gegen den COT-Index, darunter zwei Shorts bei einem Index von 100, und ergeben plus 0,5 R bei drei Gewinnern. In dieser Stichprobe trennt die COT-Uebereinstimmung die Gewinner also nicht von den Verlierern, eher im Gegenteil.",
+   "einschraenkungen": "Die Gruppen mit drei und vier Trades sind viel zu klein fuer eine Aussage, und wie oben gilt, dass der abgelesene Wert am rechten Rand der Wiedergabe steht und nicht zwingend am Einstiegstag. Die Beobachtung ist deshalb vor allem ein Hinweis auf eine moegliche Unstimmigkeit zwischen dem gesetzten Haken crit.cot und dem, was im Bild zu sehen ist, und noch keine Aussage ueber den Wert des COT-Filters.",
+   "naechster_schritt": "Bei den naechsten Bildsaetzen den COT-Index weiter mit erfassen und am Ende gegen die cot.csv zum jeweiligen Analysedatum nachrechnen statt gegen das Bild."
+  },
+  {
+   "titel": "Die drei klarsten Verlustmuster im Satz sind geometrisch und nicht fundamental",
+   "stand": "2026-12-09",
+   "stichprobe": "6 Verlusttrades unter den Bildern 76 bis 100",
+   "text": "Drei der sechs Verlierer zeigen dasselbe Bild: der Einstieg liegt gegen eine Kerze, die die Zone gerade durchschlagen hat. Bei muftezax6x82c3 steigt die letzte Kerze um 4,04 Prozent durch beide Zonen und der Trade ist ein Short. Bei mugot45q82lxz7 steigt sie um 1,48 Prozent ueber die Zone und der Trade ist ein Short. Bei mufk16gxedglko liegt der Kurs nach dem Durchschlagen unter der Zone und der Trade ist ein Long. Ein vierter Verlierer, mufs9kogirlf1d, hat die schmalste Zone des ganzen Satzes mit 79,9 bis 80,3 und damit den engsten Stopp.",
+   "einschraenkungen": "Sechs Verlierer sind zu wenig fuer eine Regel, und die Bilder zeigen den Zustand am rechten Rand der Wiedergabe, also nach dem Trade, nicht zwingend den Zustand beim Einstieg. Die Richtung passt aber zu dem, was die Einstiegs-Varianten A bis C aus dem Standardauftrag pruefen sollen.",
+   "naechster_schritt": "Diese vier Trades in den Einstiegs-Check aufnehmen und pruefen, ob Variante C mit Bestaetigungskerze in der Zone sie vermieden haette."
+  },
   {
    "titel": "Verlierer haben oft gar keine Stopp- und Ziellinie im Bild",
    "text": "Von 16 Trades haben 6 Bilder nur das Zonenrechteck ohne Stopp- und ohne Ziellinie: AUDJPY vorher, EURJPY, OEL, EURUSD live, DJI und der EURUSD-Backtest von 2017. Drei dieser Trades endeten bei minus 1 R. Das ist zunaechst eine Dokumentationsluecke und kein Befund zur Handelsqualitaet, weil der Einstiegspunkt aus diesen Bildern gar nicht ablesbar ist.",
@@ -1586,6 +1610,531 @@
     "zonenhoehe_pips": "ca. 300"
    },
    "notiz": "Verlusttrade. Sehr breites und langes Weekly-Rechteck etwa 1,2480 bis 1,2660 von Juli 2020 bis Mai 2022, Kurs 1,24918 am unteren Rand. Zwei kleinere Rechtecke links bei 1,2130 bis 1,2230 und 1,3150 bis 1,3250. COT Index FX bei 100, das ACO-Feld ist in diesem Bild leer ohne Linie. Der Kurs ist mit einer grossen Abwaertskerze in die Zone gefallen und hat sie durchschlagen."
+  },
+  {
+   "trade": "mudx45vim0x7pv",
+   "bild": "mudx45vim0x7pv_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 100,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberverkauft",
+    "aco_wert": 17.6,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Zwei Weekly-Rechtecke 1,2500 bis 1,2680 und 1,2100 bis 1,2300. Kurs 1,25879 genau an der Unterkante des oberen Rechtecks, Einstieg also am Zonenrand und nicht in der Mitte. Keine Stopp- oder Ziellinie eingezeichnet."
+  },
+  {
+   "trade": "mudxf6uil84ovc",
+   "bild": "mudxf6uil84ovc_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 0,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 93.5,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Verlusttrade. Vier waagerechte Linien links zwischen 1,2000 und 1,2700 plus ein Rechteck 1,2200 bis 1,2340. Kurs 1,26190 nach einer langen Aufwaertsserie deutlich ueber der Zone, der Short setzt gegen einen laufenden Trend."
+  },
+  {
+   "trade": "mudxif6gqhg33h",
+   "bild": "mudxif6gqhg33h_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 12,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 58.5,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Grosses Weekly-Rechteck 1,3000 bis 1,3300 ueber dem Kurs, zusaetzlich eine Linie bei 1,2620. Kurs 1,27106 weit unter der Zone, der Einstieg lag also nicht in der eingezeichneten Zone."
+  },
+  {
+   "trade": "mudyce3gsdet9x",
+   "bild": "mudyce3gsdet9x_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 96,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 76.7,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Rechteck 1,1830 bis 1,2010 mit gruener Ziellinie oben und roter Stopplinie unten, dazu ein zweites Rechteck links bei 1,2050 bis 1,2300. Kurs 1,26032 nach einer Erholung weit ueber der Zone."
+  },
+  {
+   "trade": "mudyhdehz38y77",
+   "bild": "mudyhdehz38y77_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 38,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 98.4,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": true
+   },
+   "notiz": "Rechteck 1,2200 bis 1,2400 mit gruener und roter Linie, zweites Rechteck links. Kurs 1,28076. Die einzige Kombination im Satz, bei der ein Long auf einen ueberkauften Oszillator trifft und der COT-Index mit 38 im mittleren Bereich liegt."
+  },
+  {
+   "trade": "mufizvtzn1zfir",
+   "bild": "mufizvtzn1zfir_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 2,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 48,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 87.4,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": true
+   },
+   "notiz": "Bester Trade des Satzes. Blaues Rechteck 1,3000 bis 1,3130 als zweite Zeitebene, rote Linie bei 1,3300 und gruene bei 1,3000, dazu mehrere waagerechte Marken. Kurs 1,29452 unter der blauen Zone."
+  },
+  {
+   "trade": "mufj7hv21oqawn",
+   "bild": "mufj7hv21oqawn_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 24,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 79.7,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Verschachtelte Zonen: weisses Rechteck 1,3030 bis 1,3300 und darin ein blaues 1,3000 bis 1,3120. Kurs 1,30431 liegt in beiden Zonen, also ein echter Einstieg in der Zone und nicht davor oder danach."
+  },
+  {
+   "trade": "mufk16gxedglko",
+   "bild": "mufk16gxedglko_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 100,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberverkauft",
+    "aco_wert": 0,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Wichtigster Gegenbeleg des Satzes. COT-Index 100 und Oszillator bei 0 also maximal ueberverkauft, beides spricht fuer den Long, und der Trade verliert. Rechteck 1,2400 bis 1,2600 mit gruener und roter Linie, Kurs 1,22086 unter der Zone, sie wurde also durchschlagen."
+  },
+  {
+   "trade": "mufpo025m53ymh",
+   "bild": "mufpo025m53ymh_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 0,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 100,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Rechteck 1,3500 bis 1,3620 mit roter Linie bei 1,3680 und gruener bei 1,3500. Kurs 1,34494 knapp unter der Zone. COT 0 und Oszillator 100 stehen beide maximal fuer den Short."
+  },
+  {
+   "trade": "mufpyx8ag564zc",
+   "bild": "mufpyx8ag564zc_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 100,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 20.6,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": false
+   },
+   "notiz": "Rechteck 1,3570 bis 1,3790 mit roter Linie, Kurs 1,32999 darunter. COT-Index 100 spricht gegen den Short und der Trade gewinnt trotzdem."
+  },
+  {
+   "trade": "mufqcdvku9bqn3",
+   "bild": "mufqcdvku9bqn3_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 59,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 20.3,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": false
+   },
+   "notiz": "Rechteck 1,3030 bis 1,3210, zweites Rechteck links oben. Kurs 1,34601 nach einer Aufwaertskerze von plus 1,98 Prozent deutlich ueber der Zone. Rechts oben steht eine weitere blau umrandete Zone ohne Kursberuehrung."
+  },
+  {
+   "trade": "mufrcjkruljsvf",
+   "bild": "mufrcjkruljsvf_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 79,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberverkauft",
+    "aco_wert": 17.8,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Zwei nebeneinanderliegende Rechtecke 1,3000 bis 1,3220, rechts oben eine blaue Zone mit roter und gruener Linie. Kurs 1,33897 ueber den Zonen."
+  },
+  {
+   "trade": "mufrgmlbpmgjff",
+   "bild": "mufrgmlbpmgjff_0.jpg",
+   "paar": "GBPUSD",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 22,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 60.1,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Einzelnes breites Rechteck 1,3700 bis 1,3880, Kurs 1,33588 nach einer Abwaertskerze von minus 1,24 Prozent weit darunter. Nur wenige Positionsmarken, also eine duenn gehandelte Phase."
+  },
+  {
+   "trade": "mufs3cdx6f1oqw",
+   "bild": "mufs3cdx6f1oqw_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 5,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 50.3,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Zwei Rechtecke 80,0 bis 81,0 und 78,0 bis 79,0, Kurs 74,280 nach einer Abwaertskerze von minus 2,58 Prozent weit unter beiden Zonen."
+  },
+  {
+   "trade": "mufs6eek7yphzx",
+   "bild": "mufs6eek7yphzx_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 7,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 21.0,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Verschachtelte Zonen 78,0 bis 80,0 und 76,2 bis 78,0, Kurs 73,552 darunter. Der Oszillator liegt mit 21,0 im unteren neutralen Bereich und damit gegen den Short, der Trade gewinnt trotzdem."
+  },
+  {
+   "trade": "mufs9kogirlf1d",
+   "bild": "mufs9kogirlf1d_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 26,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 95.1,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Verlusttrade mit der auffaelligsten Zonengeometrie des Satzes: eine sehr schmale Zone 79,9 bis 80,3 und der Kurs 80,256 genau darin. Zweites Rechteck 76,0 bis 78,0 weit darunter. Eine schmale Zone bedeutet einen engen Stopp und damit wenig Spielraum."
+  },
+  {
+   "trade": "muft3twve9wjbt",
+   "bild": "muft3twve9wjbt_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": 0.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 100,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 35.2,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Teilgewinn mit nur 0,5 R. Zwei Rechtecke 79,0 bis 80,8 und 78,0 bis 79,5, Kurs 81,356 darueber. COT-Index 100 stuetzt den Long voll."
+  },
+  {
+   "trade": "muft99goljjjj3",
+   "bild": "muft99goljjjj3_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 78,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 44.4,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Zwei ueberlappende Rechtecke zwischen 78,0 und 80,3, Kurs 81,684 darueber. Sauberste Kombination aus hohem COT-Index und neutralem Oszillator im Satz."
+  },
+  {
+   "trade": "muftezax6x82c3",
+   "bild": "muftezax6x82c3_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 0,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 93.2,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Verlusttrade und der klarste Fall von Einstieg gegen eine Ausbruchskerze: die letzte Kerze steigt um 4,04 Prozent auf 91,908 und durchschlaegt beide Zonen 85,0 bis 86,0 und 87,0 bis 89,0 von unten. COT 0 und Oszillator 93,2 sprachen beide fuer den Short."
+  },
+  {
+   "trade": "muftimvynclo40",
+   "bild": "muftimvynclo40_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 14,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 69.2,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": false
+   },
+   "notiz": "Verlusttrade. Rechteck 91,0 bis 93,2, Kurs 88,846 nach einer Abwaertskerze von minus 2,82 Prozent darunter. COT-Index 14 spricht gegen den Long, einer von zwei Faellen im Satz, in denen ein gegenlaeufiger COT-Index mit einem Verlust zusammenfaellt."
+  },
+  {
+   "trade": "muftlvedarf997",
+   "bild": "muftlvedarf997_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 0,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 75.7,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": false
+   },
+   "notiz": "Rechtecke 89,0 bis 93,0 und 91,0 bis 93,5, Kurs 91,850 in der oberen Zone. COT-Index 0 spricht klar gegen den Long und der Trade gewinnt trotzdem."
+  },
+  {
+   "trade": "mufu0d7jt06yry",
+   "bild": "mufu0d7jt06yry_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 0,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 100,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Verlusttrade. Sehr breites Rechteck 106,8 bis 108,8 ueber eine lange Strecke, Kurs 108,793 genau an der Oberkante nach einer steilen Aufwaertsserie. COT 0 und Oszillator 100 sprachen maximal fuer den Short, der Kurs lief trotzdem weiter."
+  },
+  {
+   "trade": "mufu37x7wv2x1g",
+   "bild": "mufu37x7wv2x1g_0.jpg",
+   "paar": "AUDJPY",
+   "dir": "long",
+   "r": 1.5,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 92,
+    "aco_sichtbar": true,
+    "aco_zustand": "neutral",
+    "aco_wert": 47.1,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": false
+   },
+   "notiz": "Rechteck 109,3 bis 110,2, Kurs 112,600 darueber. Nur wenige Positionsmarken im Bild. COT 92 stuetzt den Long."
+  },
+  {
+   "trade": "mugot45q82lxz7",
+   "bild": "mugot45q82lxz7_0.jpg",
+   "paar": "NZDCHF",
+   "dir": "short",
+   "r": -1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 5,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberkauft",
+    "aco_wert": 99.4,
+    "cot_stuetzt_richtung": true,
+    "aco_extrem": true
+   },
+   "notiz": "Verlusttrade. Rechteck 0,6400 bis 0,6530, Kurs 0,66694 nach einer Aufwaertskerze von plus 1,48 Prozent deutlich ueber der Zone. Derselbe Fehler wie bei muftezax6x82c3: Short in eine laufende Aufwaertsbewegung, die die Zone bereits durchschlagen hat."
+  },
+  {
+   "trade": "mugoxp8rmj0aml",
+   "bild": "mugoxp8rmj0aml_0.jpg",
+   "paar": "NZDCHF",
+   "dir": "short",
+   "r": 1,
+   "quelle": "backtest",
+   "phase": "nachher",
+   "tf": "1W",
+   "tags": {
+    "zone_gezeichnet": true,
+    "cot_index_sichtbar": true,
+    "cot_index": 100,
+    "aco_sichtbar": true,
+    "aco_zustand": "ueberverkauft",
+    "aco_wert": 8.3,
+    "cot_stuetzt_richtung": false,
+    "aco_extrem": true
+   },
+   "notiz": "Drei Rechtecke zwischen 0,6400 und 0,6900, Kurs 0,64358 in der untersten Zone. COT-Index 100 und ein ueberverkaufter Oszillator sprechen beide gegen den Short und der Trade gewinnt trotzdem."
   }
  ],
  "zwischenbefund": "Stand nach 50 von 234 Bildern (Lauf 08.12. 06:30). Die zweite Gruppe von 25 Bildern sind alle Backtest-Exit-Bilder auf Wochenkerzen mit COT Index FX und Asset Comparison Oscillator gegen den Dollar-Index. Auffaelligster Befund, bewusst als NICHT verwertbar gekennzeichnet: In 24 von 25 Faellen stand der COT Index auf derselben Seite wie der Trade, bei Longs zwischen 79 und 100 und bei Shorts zwischen 0 und 21. Einzige Ausnahme ist muftqkf3gjxe7v mit einem Short bei COT 66, und dieser Trade gewann. Weil die COT-Ausrichtung praktisch konstant ist, trennt sie in dieser Stichprobe Gewinner nicht von Verlierern: alle fuenf Verlusttrades der Gruppe waren ebenfalls COT-konform. Der Asset Comparison Oscillator gegen den Dollar-Index liefert ebenfalls keine Trennung, Extremwerte unter 5 und ueber 90 kommen bei Gewinnern wie bei Verlierern vor. Ein moeglicher Ansatz fuer spaeter, noch zu klein fuer eine Aussage: bei murhv8vm12ab83 ist eine lange Dochtkerze ueber den Zonenrand der sichtbare Stoppgrund, waehrend die Kerze selbst in der Zone schliesst. Stopplinien sind nur auf 12 der 25 Bilder eingezeichnet, Ziellinien auf 6. Keine dieser Beobachtungen erfuellt die Schwelle von 8 Trades mit klarem Vorteil, deshalb steht nichts davon in analyse.json."
